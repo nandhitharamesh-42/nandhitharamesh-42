@@ -5,13 +5,6 @@ Hey, I'm Nandhitha 👋
 🌱 Currently learning C, Python & Git  
 🚀 Building my skills one project at a time
 
-## 🛠️ Skills & Technologies
-- C
-- Python
-- Git & GitHub
-- HTML & CSS
-- Problem Solving
-
 ## 📚 Currently Learning
 - Data Structures & Algorithms
 - Python
