@@ -1,16 +1,26 @@
-## Hi there 👋
+Hey, I'm Nandhitha 👋
 
-<!--
-**nandhitharamesh-42/nandhitharamesh-42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year BTech Computer Science Student  
+💻 Exploring Programming, Development & Technology  
+🌱 Currently learning C, Python & Git  
+🚀 Building my skills one project at a time
 
-Here are some ideas to get you started:
+## 🛠️ Skills & Technologies
+- C
+- Python
+- Git & GitHub
+- HTML & CSS
+- Problem Solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+- Data Structures & Algorithms
+- Python
+- Web Development
+- Git & GitHub
+
+## 🔨 What I'm Working On
+- Beginner coding projects
+- College projects
+- Improving my problem-solving skills
+- Exploring different areas of Computer Science
+
